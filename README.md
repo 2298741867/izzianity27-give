@@ -15,6 +15,6 @@ Live at https://covenant.izzianity27.org/give
 
 ## License
 
-Copyright 2026 Izzuddin Stonewall Slaton
+Copyright 2026 izzuddin Stonewall Slaton
 
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
