@@ -13,6 +13,16 @@ a charitable donation and is never mixed with charity giving.
 
 Live at https://covenant.izzianity27.org/give
 
+## Develop
+
+```bash
+npm install
+npm start    # serve the page at http://127.0.0.1:8765/
+npm test
+npm run lint
+npm run build
+```
+
 ## License
 
 Copyright 2026 izzuddin Stonewall Slaton
