@@ -12,6 +12,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check static Give Direct page
+        run: |
+          set -eu
+          test -f index.html
+          grep -q "stjude.org" index.html
+          grep -q "soberlivingamerica.org/donate" index.html
+          grep -q "ronaldmcdonaldhouse.org/donate" index.html
+          grep -q "izzie" index.html
+          if grep -q "Izzie" index.html; then
+            echo "Capital-I Izzie found; branding is lowercase izzie"
+            exit 1
+          fi
+          echo "Give Direct page check passed"
+
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
