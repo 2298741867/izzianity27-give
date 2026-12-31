@@ -25,5 +25,3 @@ jobs:
             exit 1
           fi
           echo "Give Direct page check passed"
-
-na
